@@ -96,7 +96,7 @@ CreateThread(function()
                     description = 'Požádat o jídlo',
                     onSelect = function()
                         playEatAnimation()
-                        TriggerEvent('esx_status:add', 'hunger', 1000000) -- přidá hodně jídla
+                        TriggerEvent('esx_status:add', 'hunger', 1000000)
                     end
                 },
                 {
@@ -104,9 +104,10 @@ CreateThread(function()
                     description = 'Požádat o pití',
                     onSelect = function()
                         playDrinkAnimation()
-                        TriggerEvent('esx_status:add', 'thirst', 1000000) -- přidá hodně pití
+                        TriggerEvent('esx_status:add', 'thirst', 1000000)
                     end
                 }
         }
     })
+
 end)
