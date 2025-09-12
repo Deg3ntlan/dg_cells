@@ -12,4 +12,5 @@ Config.pedCoords = {
     {coords = vector4(1848.5294, 3673.9060, 33.3261, 33.4635), model = "s_m_y_prismuscl_01"},      -- LSSD
     {coords = vector4(1845.7355, 3672.2935, 33.3261, 29.5534), model = "s_m_y_prismuscl_01"},      -- LSSD
     {coords = vector4(1842.8439, 3670.6235, 33.3261, 32.1201), model = "s_m_y_prismuscl_01"},      -- LSSD
+-- lokace se dají duplikovat stačí pouze zkopírovat řádek na tímto a změnit coords. :-)
 }
